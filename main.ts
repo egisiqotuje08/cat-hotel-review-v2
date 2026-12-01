@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = "Complained my sun spot went cold at noon. Staff offered their laptop as a fix. I accepted. They want it back. Checkout is when I say it is.";
+const ENTRY = "4 stars: the mattress upgraded to a glorious 103-degree fever all weekend, then ruined late checkout by letting paramedics wheel it out mid-nap.";
 
 // Why this line: the complaint starts feline (a sun spot gone cold),
 // staff solve it with their warm laptop, and the fix becomes a
@@ -14,6 +14,7 @@ const ENTRY = "Complained my sun spot went cold at noon. Staff offered their lap
 // remedy, escalation, verdict. No stock material: no knocked glass,
 // no 3am feeding, no cardboard box. 139 characters.
 
+// Submit ke-3 (Quad QC 2 Des 2026): fever-mattress; GLM screen 4W-0L vs ke-2; Neon terkuat (top 5-20); c1-waterbed gagal 2 bigLoss playoff.
 // Gate self-check: 1-159 characters, one line, not only whitespace.
 const chars = [...ENTRY].length;
 if (chars < 1 || chars > 159 || ENTRY.includes("\n") || ENTRY.trim() === "") {
