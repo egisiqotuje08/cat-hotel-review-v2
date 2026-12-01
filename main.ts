@@ -1,18 +1,21 @@
-// Cat Hotel Review: One Line, No Mercy — make.fun entry (v2).
+// Cat Hotel Review: One Line, No Mercy — make.fun entry (v3).
 // Writes one line to /output/entry.txt: a cat reviewing its human
 // the way a guest reviews a hotel stay.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = "Complained my sun spot went cold at noon. Staff offered their laptop as a fix. I accepted. They want it back. Checkout is when I say it is.";
+const ENTRY = "1 star: the mattress spent 9 months expanding into a heated massage waterbed, sprang a leak mid-knead, and returned flat with an 8-pound siren.";
 
-// Why this line: the complaint starts feline (a sun spot gone cold),
-// staff solve it with their warm laptop, and the fix becomes a
-// hostage — the cat now sets checkout time. The human-as-staff
-// reaction is the second beat the previous entry lacked: complaint,
-// remedy, escalation, verdict. No stock material: no knocked glass,
-// no 3am feeding, no cardboard box. 139 characters.
+// Why this line: the human is the stay itself — a mattress that spent
+// nine months upgrading into a heated massage waterbed, sprang a leak
+// under the guest's kneading, and returned flat, accompanied by an
+// 8-pound siren. Three escalating images in one seamless sentence:
+// pregnancy as a hotel renovation, waters breaking as a cat-caused
+// puncture, a newborn dismissed as an amenity defect. The complaint is
+// unmistakably feline ("mid-knead"), the star rating is merciless, and
+// every word sets up the laugh: the review's verdict lands on the
+// siren, not on the guest's attitude. 143 characters.
 
 // Gate self-check: 1-159 characters, one line, not only whitespace.
 const chars = [...ENTRY].length;
